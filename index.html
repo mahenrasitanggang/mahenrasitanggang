@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahenra Sitanggang | Mechanical Engineer</title>
+<meta name="description" content="Portfolio of Mahenra Sitanggang, Mechanical Engineering graduate: CNC machining, maintenance, welding and IoT projects.">
+<style>
+:root{--bg:#f1f3f5;--ink:#152028;--mut:#55616c;--line:#b9c2ca;--acc:#0b57d0;--pane:#e6eaee}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1519;--ink:#e6ebef;--mut:#9aa6b0;--line:#33414b;--acc:#7db2ff;--pane:#162027}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI","Helvetica Neue",Arial,sans-serif}
+a{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+main{max-width:880px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:1.25rem;margin:48px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+h3{font-size:1.05rem;margin:0}
+p{margin:0 0 12px;max-width:68ch}
+.role{font-size:1.15rem;color:var(--mut);margin-bottom:20px}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px;margin:18px 0 28px;font-weight:600}
+.tb{width:100%;border-collapse:collapse;border:2px solid var(--ink);font-size:.95rem}
+.tb th,.tb td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+.tb th{width:34%;background:var(--pane);font-weight:600}
+.proj{border:2px solid var(--ink);margin-bottom:18px}
+.proj header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 14px;background:var(--pane);border-bottom:1px solid var(--line)}
+.proj header span{color:var(--mut);font-size:.9rem}
+.proj .body{padding:14px}
+.spec{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:10px 0 12px;font-size:.95rem}
+.spec dt{color:var(--mut)}
+.spec dd{margin:0}
+.job{margin-bottom:18px}
+.job span{color:var(--mut);font-size:.9rem}
+ul{margin:6px 0 0;padding-left:20px}
+li{margin-bottom:4px}
+.skills dt{font-weight:600;margin-top:10px}
+.skills dd{margin:0;color:var(--mut)}
+footer{margin-top:48px;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+@media(max-width:520px){.tb th{width:40%}}
+</style>
+</head>
+<body>
+<main>
+<h1>Mahenra Sitanggang</h1>
+<p class="role">Mechanical Engineer | CNC machining, maintenance, IoT</p>
+<p>Mechanical Engineering graduate who builds and tests machines, from a laptop-controlled CNC router to a solar-ready field sensor. I am looking for a [target position, e.g. maintenance engineer / production trainee] role where I can [one sentence on what you want to do].</p>
+<nav class="links" aria-label="Contact links">
+<a href="https://github.com/[username]">GitHub</a>
+<a href="https://www.linkedin.com/in/[linkedin-id]">LinkedIn</a>
+<a href="mailto:[email]">Email</a>
+<a href="CV_Mahenra_Sitanggang.pdf">Download CV (PDF)</a>
+</nav>
+<table class="tb">
+<tr><th>Degree</th><td>D3 Mechanical Engineering</td></tr>
+<tr><th>Institution</th><td>Politeknik Negeri Medan, 2023 to 2026</td></tr>
+<tr><th>GPA</th><td>3.44 / 4.00</td></tr>
+<tr><th>Certified</th><td>Building Mechanical Work Supervisor (BNSP), SMAW Welding Foreman</td></tr>
+<tr><th>Location</th><td>[City, Province], open to relocation: [yes / no]</td></tr>
+</table>
+
+<h2>Projects</h2>
+
+<article class="proj">
+<header><h3>Laptop-Based Mini CNC Router and Taguchi Optimization</h3><span>Final project, May to Jul 2026</span></header>
+<div class="body">
+<p>Designed, built, and commissioned a 3-axis CNC router, then optimized spindle speed, feed rate, and depth of cut for Pinus merkusii wood.</p>
+<dl class="spec">
+<dt>Result</dt><dd>Lowest Ra 4.690 µm, 58% below the roughest trial (11.226 µm)</dd>
+<dt>Machine</dt><dd>300×300×100 mm work area, component cost Rp 7.2 million</dd>
+<dt>Accuracy</dt><dd>1.0 to 1.5% dimensional error on 40 mm test shapes</dd>
+<dt>Method</dt><dd>Taguchi L9 (9 trials instead of 27), S/N ratio, ANOVA in Minitab</dd>
+<dt>Tools</dt><dd>SolidWorks, Vectric Aspire, Mach3, TB6600, Mitutoyo SJ-210</dd>
+</dl>
+<a href="https://github.com/[username]/cnc-router-taguchi-pinus">Read the case study</a>
+</div>
+</article>
+
+<article class="proj">
+<header><h3>Water-Level Monitor with SMS Alerts for Rice Fields</h3><span>MSIB, Ministry of Agriculture, Nov to Dec 2024</span></header>
+<div class="body">
+<p>Arduino-based system that measures water level with an ultrasonic sensor and sends an SMS when the level leaves a safe range. Field-tested in Dadahup, Central Kalimantan.</p>
+<dl class="spec">
+<dt>Result</dt><dd>±1 cm accuracy, SMS delivered in 5 to 10 seconds on average</dd>
+<dt>Built in</dt><dd>13 days, team of [X]</dd>
+<dt>My role</dt><dd>[your role, e.g. firmware, wiring, testing, documentation]</dd>
+<dt>Tools</dt><dd>Arduino Uno, HC-SR04, SIM800L, Li-ion with step-down converter</dd>
+</dl>
+<a href="https://github.com/[username]/water-level-monitoring-gsm">Read the case study</a>
+</div>
+</article>
+
+<article class="proj">
+<header><h3>IoT Ground Leakage Current Monitor</h3><span>Personal project, [year]</span></header>
+<div class="body">
+<p>Monitors milliampere-level ground leakage current and reports to a phone app. Rewrote the firmware to fix RMS calculation, ADC gain, and calibration.</p>
+<dl class="spec">
+<dt>Result</dt><dd>[error ±X mA against a reference clamp meter]</dd>
+<dt>Tools</dt><dd>ESP8266, ADS1115, SCT-013-030, Blynk</dd>
+</dl>
+<a href="https://github.com/[username]/iot-leakage-current-monitor">Read the case study</a>
+</div>
+</article>
+
+<h2>Experience</h2>
+<div class="job">
+<h3>Maintenance and Planning Service Intern, PT Pertamina Patra Niaga, Fuel Terminal Medan</h3>
+<span>Feb to Apr 2026</span>
+<ul>
+<li>Supported routine inspection and preventive maintenance of [X] [pumps / tanks / utilities], completing [X] checklists.</li>
+<li>Assisted maintenance planning by updating [X] work orders in [Excel / SAP PM].</li>
+<li>Applied HSSE procedures in [X] field activities with [zero incidents].</li>
+</ul>
+</div>
+<div class="job">
+<h3>MSIB Participant, Modern Agricultural Mechanization, BPPSDMP Ministry of Agriculture</h3>
+<span>Sep to Dec 2024</span>
+<ul>
+<li>Developed the water-level monitoring system above with a team of [X].</li>
+<li>Operated [type of machinery] in [X] field sessions and documented [what].</li>
+</ul>
+</div>
+
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Design and CAM</dt><dd>SolidWorks, AutoCAD, Vectric Aspire, G-code</dd>
+<dt>Manufacturing</dt><dd>CNC router (Mach3), lathe, milling, welding (SMAW, GMAW, GTAW)</dd>
+<dt>Maintenance</dt><dd>Preventive maintenance, pneumatics, hydraulics, troubleshooting, HSSE</dd>
+<dt>Electronics and IoT</dt><dd>Arduino, ESP32, ESP8266, Blynk, sensor calibration</dd>
+<dt>Analysis</dt><dd>Taguchi design of experiments, ANOVA, Minitab, surface roughness measurement</dd>
+<dt>Language</dt><dd>English (TOEIC [score], [test date]), Indonesian (native)</dd>
+</dl>
+
+<footer>Contact: <a href="mailto:[email]">[email]</a> | <a href="https://www.linkedin.com/in/[linkedin-id]">LinkedIn</a> | © 2026 Mahenra Sitanggang</footer>
+</main>
+</body>
+</html>
