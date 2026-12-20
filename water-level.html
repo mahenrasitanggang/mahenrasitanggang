@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water-Level Monitor with SMS Alerts | Mahenra Sitanggang</title>
+<meta name="description" content="An Arduino-based water-level monitor for rice fields that sends SMS alerts, built and field-tested during an MSIB internship at the Ministry of Agriculture.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">Back to portfolio</a>
+<h1>Water-Level Monitor with SMS Alerts for Rice Fields</h1>
+<p class="meta">MSIB, BPPSDMP Ministry of Agriculture | Nov to Dec 2024 | Team of 5</p>
+<img class="hero" src="images/field-installation.jpg" alt="Water-level monitor installed in a paddy field in Dadahup" onerror="this.remove()">
+<p>An Arduino-based remote monitor. An HC-SR04 ultrasonic sensor measures the water level and a SIM800L GSM module sends an SMS when the level crosses the upper or lower threshold, so a farmer does not need to visit the field. It was built in 13 days (28 Nov to 10 Dec 2024) and field-tested on a paddy field in Dadahup, Kapuas, Central Kalimantan.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>The sensor sends an ultrasonic pulse and the Arduino measures the echo time.</li>
+<li>Distance in cm = (duration × 0.034) / 2.</li>
+<li>Every 5 seconds the distance is compared with the lower and upper thresholds (configurable, 10 to 40 cm).</li>
+<li>Outside the range, an LED turns on and the SIM800L sends an SMS with the current level.</li>
+</ol>
+<figure><img src="images/sms-alert.png" alt="SMS alert screenshot" onerror="this.closest('figure').remove()"><figcaption>SMS alert received on a phone</figcaption></figure>
+
+<h2>Hardware</h2>
+<table>
+<tr><td>Arduino Uno</td><td>Controller</td></tr>
+<tr><td>HC-SR04</td><td>Ultrasonic distance sensor</td></tr>
+<tr><td>SIM800L with external antenna</td><td>SMS communication</td></tr>
+<tr><td>Waterproof enclosure on a pole</td><td>Field housing</td></tr>
+</table>
+<figure><img src="images/enclosure-design-3d.png" alt="3D installation design" onerror="this.closest('figure').remove()"><figcaption>3D installation design</figcaption></figure>
+
+<h2>Results</h2>
+<table>
+<tr><td>Accuracy</td><td>±1 cm</td></tr>
+<tr><td>SMS delivery</td><td>5 to 10 seconds on average in field testing</td></tr>
+</table>
+
+<h2>Problems found and fixes</h2>
+<table>
+<tr><td>GSM module resets</td><td>Stabilizing capacitor</td></tr>
+<tr><td>Weak signal, delayed or failed SMS</td><td>External antenna and SMS resend logic</td></tr>
+<tr><td>Sensor interference</td><td>Sensor shield</td></tr>
+<tr><td>Water entering the enclosure</td><td>Rubber-sealed enclosure</td></tr>
+</table>
+<figure><img src="images/circuit-simulation.png" alt="Circuit simulation" onerror="this.closest('figure').remove()"><figcaption>Circuit simulation</figcaption></figure>
+
+<h2>Deliverables and next steps</h2>
+<p>I delivered a circuit simulation, a 3D installation illustration, technical documentation, and a final project report. Next steps would be scheduled sending to save power, an IoT dashboard, and automatic pump control.</p>
+
+<footer><a href="https://github.com/Mahenr4/water-level-monitoring-gsm">Source files and documents on GitHub</a> | <a href="mailto:mahenrasitanggang000@gmail.com">mahenrasitanggang000@gmail.com</a></footer>
+</main>
+</body>
+</html>

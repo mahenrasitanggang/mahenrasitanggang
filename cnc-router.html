@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini CNC Router and Taguchi Optimization | Mahenra Sitanggang</title>
+<meta name="description" content="Final project: a laptop-based 3-axis CNC router and a Taguchi L9 optimization of machining parameters for Pinus merkusii wood.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">Back to portfolio</a>
+<h1>Laptop-Based Mini CNC Router and Taguchi Optimization</h1>
+<p class="meta">Final project, D3 Mechanical Engineering, Politeknik Negeri Medan | May to Jul 2026</p>
+<img class="hero" src="images/cnc-router-machine.jpg" alt="Laptop-based mini CNC router built for the final project" onerror="this.remove()">
+<p>I designed, built, and commissioned a 3-axis CNC router, then used a Taguchi L9 experiment to find the spindle speed, feed rate, and depth of cut that give the smoothest surface on Pinus merkusii wood. The lowest roughness was Ra 4.690 µm, 58% lower than the roughest trial (Ra 11.226 µm). The work was defended before a 3-member examiner panel in Jul 2026.</p>
+
+<h2>Machine</h2>
+<table>
+<tr><td>Type</td><td>3-axis CNC router, laptop-controlled</td></tr>
+<tr><td>Work area</td><td>300×300×100 mm</td></tr>
+<tr><td>Frame</td><td>Aluminum extrusion</td></tr>
+<tr><td>Motors and drive</td><td>NEMA 23 and NEMA 17 steppers, T8 lead screws, TB6600 drivers</td></tr>
+<tr><td>Controller</td><td>Mach3</td></tr>
+<tr><td>Design</td><td>SolidWorks</td></tr>
+<tr><td>Component cost</td><td>Rp 7.2 million</td></tr>
+</table>
+<figure><img src="images/electronics-wiring.jpg" alt="Electronics and wiring" onerror="this.closest('figure').remove()"><figcaption>Electronics and wiring</figcaption></figure>
+
+<h2>Validation</h2>
+<p>I checked the machine with mechanical, electrical, software, and spindle-speed (tachometer) tests. A dimensional accuracy test cut a 40 mm square and a Ø40 mm circle, with 1.0 to 1.5% error.</p>
+<figure><img src="images/accuracy-test.jpg" alt="Accuracy test pieces" onerror="this.closest('figure').remove()"><figcaption>Accuracy test pieces</figcaption></figure>
+
+<h2>Experiment</h2>
+<p>A Taguchi L9 design (3 factors, 3 levels) needs 9 trials instead of 27 for a full factorial. I varied spindle speed, feed rate, and depth of cut, measured Ra with a Mitutoyo SJ-210 at 3 points per specimen, and analyzed the data in Minitab with S/N ratio, main effects, and ANOVA.</p>
+<figure><img src="images/specimens.jpg" alt="Machined specimens" onerror="this.closest('figure').remove()"><figcaption>Machined specimens</figcaption></figure>
+
+<h2>Results</h2>
+<table>
+<tr><td>Best trial</td><td>18,000 RPM, 600 mm/min, 0.5 mm depth of cut: Ra 4.690 µm</td></tr>
+<tr><td>Roughest trial</td><td>Ra 11.226 µm</td></tr>
+<tr><td>Improvement</td><td>58% lower than the roughest trial</td></tr>
+<tr><td>ANOVA contribution</td><td>Depth of cut 49.1%, feed rate 44.9%, spindle speed 2.8%</td></tr>
+</table>
+<p>Depth of cut and feed rate together account for about 94% of the variation in roughness.</p>
+<figure><img src="images/main-effects-plot.png" alt="Main effects plot from Minitab" onerror="this.closest('figure').remove()"><figcaption>Main effects plot (Minitab)</figcaption></figure>
+
+<h2>Limitations</h2>
+<p>All ANOVA p-values are above 0.05, so I report the effects as contributions, not as statistically significant. Each trial used one specimen with three measurement points, and the best setting matched trial 8, so no separate confirmation run was made.</p>
+
+<footer><a href="https://github.com/Mahenr4/cnc-router-taguchi-pinus">Source files and documents on GitHub</a> | <a href="mailto:mahenrasitanggang000@gmail.com">mahenrasitanggang000@gmail.com</a></footer>
+</main>
+</body>
+</html>
