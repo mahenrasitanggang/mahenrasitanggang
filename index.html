@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mahenra Sitanggang | Mechanical Engineer</title>
 <meta name="description" content="Portfolio of Mahenra Sitanggang, Mechanical Engineering (D3) graduate: CNC machining, preventive maintenance, welding and IoT projects.">
+h2{border-bottom:2px solid var(--hl)}
+.proj header{border-top:4px solid var(--hl)}
+.hero-top{display:flex;align-items:center;gap:32px;margin:0 0 28px}
+.hero-top img{flex:none;width:190px;height:190px;object-fit:cover;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--hl)}
+.hero-top h1{font-size:clamp(2.4rem,8vw,4.2rem);line-height:1;margin:0 0 14px;letter-spacing:-.03em}
+.hero-top h1::after{content:"";display:block;width:72px;height:6px;background:var(--hl);margin-top:14px}
+.hero-top .role{font-size:1.2rem;font-weight:600;color:var(--acc);margin-bottom:12px}
+@media(max-width:600px){.hero-top{flex-direction:column;align-items:flex-start;gap:24px}.hero-top img{width:140px;height:140px}}
 <style>
-:root{--bg:#f1f3f5;--ink:#152028;--mut:#55616c;--line:#b9c2ca;--acc:#0b57d0;--pane:#e6eaee}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1519;--ink:#e6ebef;--mut:#9aa6b0;--line:#33414b;--acc:#7db2ff;--pane:#162027}}
+:root{--bg:#f5f4f2;--ink:#24272b;--mut:#5f646b;--line:#cfcac2;--acc:#b45309;--pane:#ebe8e3;--hl:#f59e0b}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1e21;--ink:#ececec;--mut:#a4a8ad;--line:#3a3d42;--acc:#fbbf24;--pane:#26292d;--hl:#f59e0b}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI","Helvetica Neue",Arial,sans-serif}
@@ -42,9 +50,14 @@ footer{margin-top:48px;padding-top:14px;border-top:1px solid var(--line);color:v
 </head>
 <body>
 <main>
+<div class="hero-top">
+<img src="images/profile.jpg" alt="Photo of Mahenra Sitanggang" width="190" height="190" onerror="this.remove()">
+<div>
 <h1>Mahenra Sitanggang</h1>
 <p class="role">Mechanical Engineer | Operation, maintenance, manufacturing</p>
 <p>Mechanical Engineering (D3) graduate with two industrial internships (Pertamina Patra Niaga, Ministry of Agriculture). Hands-on in CNC machining, lathe and milling, SMAW/GMAW/GTAW welding, and preventive maintenance. I built and optimized a laptop-based CNC router using Taguchi L9. Seeking mechanical operation, maintenance, manufacturing, and industrial production positions.</p>
+</div>
+</div>
 <nav class="links" aria-label="Contact links">
 <a href="https://github.com/Mahenr4">GitHub</a>
 <a href="https://www.linkedin.com/in/mahenra-sitanggang-480606290">LinkedIn</a>
